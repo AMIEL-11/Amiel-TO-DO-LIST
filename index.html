@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amiel Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>You've got <span id="task-count">0</span> tasks<br>to crush today</h1>
+            <div class="search-bar">
+                <input type="text" id="search" placeholder="Search tasks...">
+            </div>
+            <div class="categories">
+                <button class="pill active" data-filter="all">All (History)</button>
+                <button class="pill" data-filter="work">Work</button>
+                <button class="pill" data-filter="personal">Personal</button>
+                <button class="pill" data-filter="done">Done</button> <!-- NEW BUTTON -->
+            </div>
+        </header>
+
+        <main id="task-list">
+            <!-- Tasks will be injected here -->
+        </main>
+
+        <!-- Optional: Button to clear finished tasks -->
+        <button id="clear-history" style="margin: 10px auto; display: block; background: none; border: none; color: #A69080; cursor: pointer; font-size: 0.8rem;">Clear All Completed</button>
+
+        <div class="add-task-container">
+            <input type="text" id="new-task-input" placeholder="What's next?">
+            <select id="priority-input">
+                <option value="low">Low</option>
+                <option value="medium" selected>Medium</option>
+                <option value="high">High</option>
+            </select>
+            <button id="add-btn">+</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
